@@ -1,0 +1,30 @@
+segmentation:
+  white_threshold: 245
+  saturation_threshold: 0.12
+  min_component_area: 16
+  morphology_kernel: 3
+
+edge:
+  canny_low: 80
+  canny_high: 180
+
+score_normalization:
+  foreground_target: 0.72
+  foreground_tolerance: 0.30
+  edge_target: 0.11
+  edge_tolerance: 0.12
+  skeleton_target: 0.045
+  skeleton_tolerance: 0.060
+  component_penalty: 0.20
+
+fixed_weights:
+  foreground_score: 0.15
+  background_score: 0.15
+  edge_score: 0.15
+  skeleton_score: 0.10
+  connectivity_score: 0.20
+  symmetry_score: 0.25
+
+adcs:
+  grid_step: 0.05
+  objective: pearson

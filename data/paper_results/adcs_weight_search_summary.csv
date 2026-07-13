@@ -1,0 +1,4 @@
+﻿method,optimization,pearson,spearman,w_foreground_score,w_background_score,w_edge_score,w_skeleton_score,w_connectivity_score,w_symmetry_score
+Fixed DCS,Manual prior weights,0.422821570009795,0.39930008695285735,0.15,0.15,0.15,0.1,0.2,0.25
+ADCS-Pearson,Grid search maximize Pearson corr. with HumanScore,0.5962785822760572,0.24868689626011295,0.2,0.0,0.0,0.0,0.35000000000000003,0.45
+ADCS-Spearman,Grid search maximize Spearman corr. with HumanScore,0.27902130412177156,0.6619975125797373,0.05,0.0,0.2,0.2,0.0,0.55

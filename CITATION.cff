@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "DaiCut-LoRA++"
+message: "If you use this code, please cite the DaiCut-LoRA++ paper."
+type: software
+authors:
+  - family-names: "To be updated"
+    given-names: "Authors"
+version: 0.1.0
+date-released: 2026-07-12
+repository-code: "https://github.com/USERNAME/DaiCut-LoRA-plus"

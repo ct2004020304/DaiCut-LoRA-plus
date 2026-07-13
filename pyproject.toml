@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "daicut-lora-plus"
+version = "0.1.0"
+description = "Reproducible implementation of DaiCut-Score, ADCS, DCS-GS and ADCS-GS for few-shot Dai paper-cut image generation."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "DaiCut-LoRA++ Authors"}]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "Pillow>=10.0",
+  "opencv-python-headless>=4.9",
+  "scikit-image>=0.22",
+  "scipy>=1.11",
+  "PyYAML>=6.0",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+training = [
+  "torch>=2.1",
+  "torchvision>=0.16",
+  "diffusers>=0.30",
+  "transformers>=4.40",
+  "accelerate>=0.29",
+  "peft>=0.11",
+  "safetensors>=0.4",
+]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+daicut-metrics = "daicut_lora_plus.cli:metrics_main"
+daicut-adcs = "daicut_lora_plus.cli:adcs_main"
+daicut-select = "daicut_lora_plus.cli:select_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
